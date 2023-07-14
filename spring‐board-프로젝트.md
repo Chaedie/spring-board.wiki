@@ -1,6 +1,5 @@
-# spring-board 프로젝트
-
 - Spring Boot 학습을 위한 게시판 프로젝트입니다.
+
 ## 프로젝트 목적
 - Java/Spring-boot를 활용한 백엔드 개발 학습
 - JPA, DB 학습 (성능 최적화)
