@@ -31,7 +31,7 @@
     - [x] 비회원 댓글 작성 시 이름 비밀먼호
     - [ ] 비회원 댓글 삭제 - (같은 로직이므로 보류)
 - 통계 기능
-    - [ ] [팀 게시판 추가](https://github.com/Chaedie/spring-board/wiki/%ED%8C%80-%EA%B2%8C%EC%8B%9C%ED%8C%90-%EC%B6%94%EA%B0%80)
+    - [x] [팀 게시판 추가](https://github.com/Chaedie/spring-board/wiki/%ED%8C%80-%EA%B2%8C%EC%8B%9C%ED%8C%90-%EC%B6%94%EA%B0%80)
     - [ ] 게시글 조회수
     - [ ] 게시판 별 조회수
     - [ ] 사이트 Today, Total
