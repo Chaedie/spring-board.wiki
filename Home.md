@@ -8,7 +8,7 @@
     - [x] 글 작성 CRUD
     - [x] 페이지네이션
     - [x] AWS S3 활용 사진 1개 첨부
-    - [x] JPA 연관관계 매핑 학습 후 사진 여러 건 추가
+    - [x] [JPA 연관관계 매핑 학습 후 사진 여러 건 추가](https://github.com/Chaedie/spring-board/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EB%8B%B9-%EC%97%AC%EB%9F%AC-%ED%8C%8C%EC%9D%BC-%EC%A0%80%EC%9E%A5%EC%9D%B4-%EC%96%B4%EB%A0%A4%EC%9B%80-(JPA-Mapping-%EA%B0%9C%EB%85%90-%EB%B6%80%EC%A1%B1)-(23.07.12-~-23.07.14))
 - 댓글 CRUD
     - [ ] 댓글 CRUD
 - 회원 기능
