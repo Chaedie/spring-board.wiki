@@ -1,6 +1,6 @@
 # spring‐board 프로젝트
 
-- Spring Boot 학습을 위한 게시판 프로젝트입니다.
+- Spring Boot, JPA, Redis, DB 학습을 위한 프로젝트입니다.
 - 기간 23.07.11 ~ 23.08.01 (3주)
 
 ## 프로젝트 목적
