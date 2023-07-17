@@ -18,6 +18,22 @@
 - try-catch ( orElseThrow, throw new Exception() ) 로 처리되는 에러 처리 로직을 ExceptionHandle에서 한번에 받아주어 try-catch문 없이 throw만 해주면 알아서 핸들러가 받아서 처리하도록 변경되었다.
 - [Feat: 에러 처리를 위한 ExceptionHandler 정의](https://github.com/Chaedie/spring-board/pull/19#top)
 #19
+```java
+  @ExceptionHandler(ItemNotFoundException.class)
+    protected String handleItemNotFoundException(ItemNotFoundException ex, Model model) {
+        log.error("handleItemNotFoundException  ", ex);
+        ErrorCode errorCode = PostErrorCode.ITEM_NOT_FOUND;
+        final ErrorResponse errorResponse = ErrorResponse.builder()
+                .httpStatus(errorCode.getHttpStatus())
+                .errorCode(errorCode.getErrorCode())
+                .message(errorCode.getMessage())
+                .build();
+
+        model.addAttribute(errorResponse);
+
+        return "errors/error";
+    }
+```
 
 ### 생각
 
