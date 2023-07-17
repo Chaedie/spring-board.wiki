@@ -38,7 +38,8 @@
     - [ ] 회원 수, 게시글 수, 댓글 수
 - 추가 학습
     - [x] lucy-xss-servlet 세팅
-    - [ ] logger 세팅
+    - [x] logger 세팅
+    - [x] [에러 처리 핸들러 설정](https://github.com/Chaedie/spring-board/wiki/ExceptionHandler-%EC%A0%95%EC%9D%98)
     - [ ] 부하 데이터 뽑기
     - [ ] [스케쥴] 지속적으로 게시글 작성 되도록
     - [ ] 게시글 많은 경우 최적화
