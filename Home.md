@@ -49,6 +49,7 @@
         - [ ] navBar 팀 정보 캐싱
         - [ ] 리스트 페이지 캐싱
         - [ ] 통계 데이터 캐싱
+    - [ ] Data-JPA -> MyBatis 변경 후 SQL 쿼리 실행 계획 확인 및 최적화
 - 회원 기능
     - [ ] [스프링 시큐리티 학습](https://github.com/Chaedie/spring-security-in-action/commits/main)
     - [ ] [인증] 회원 가입, 로그인
