@@ -32,6 +32,11 @@
     - [x] 비회원 글 삭제
     - [x] 비회원 댓글 작성 시 이름 비밀먼호
     - [ ] 비회원 댓글 삭제 - (같은 로직이므로 보류)
+- 회원 기능
+    - [ ] [스프링 시큐리티 학습](https://github.com/Chaedie/spring-security-in-action/commits/main)
+    - [ ] [인증] 회원 가입, 로그인
+    - [ ] [인가] 로그인 된 팀에 따라 게시판 입장 가능 여부
+    - [ ]  마이페이지 (프로필 사진, 로그인 수, 글 리스트, 댓글 리스트)
 - 통계 기능
     - [x] [팀 게시판 추가](https://github.com/Chaedie/spring-board/wiki/%ED%8C%80-%EA%B2%8C%EC%8B%9C%ED%8C%90-%EC%B6%94%EA%B0%80)
     - [ ] 게시글 조회수
@@ -50,8 +55,3 @@
         - [ ] 리스트 페이지 캐싱
         - [ ] 통계 데이터 캐싱
     - [ ] Data-JPA -> MyBatis 변경 후 SQL 쿼리 실행 계획 확인 및 최적화
-- 회원 기능
-    - [ ] [스프링 시큐리티 학습](https://github.com/Chaedie/spring-security-in-action/commits/main)
-    - [ ] [인증] 회원 가입, 로그인
-    - [ ] [인가] 로그인 된 팀에 따라 게시판 입장 가능 여부
-    - [ ]  마이페이지 (프로필 사진, 로그인 수, 글 리스트, 댓글 리스트)
