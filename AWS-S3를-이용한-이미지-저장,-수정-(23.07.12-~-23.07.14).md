@@ -39,7 +39,7 @@ Welcome to the spring-board wiki!
 
 ---
 
-#### 양방향 관계 설정, CascadeType.ALL로 해결
+#### 양방향 관계 설정, CascadeType.PERSIST로 해결
 
 > 23.07.14 00:00
 
@@ -47,7 +47,7 @@ Welcome to the spring-board wiki!
 - 하지만 그럼에도 불구하고 꽤 많은 시간을 헤매었다.
     - 1)양방향 연관관계 매핑을 제대로 해줘야 한다는 점,
     - 2)builder 패턴을 통해 post를 만드는 경우 `List<UploadFile>` 이 null이 나올 수 있다는 점을 몰랐다.
-    - 3)또한 `@OneToMany(mappedBy = "post", cascade = CascadeType.ALL)`에서 CascadeType.ALL 또는 PERSIST를 통해 JPA에게 자동으로 매핑된
+    - 3)또한 `@OneToMany(mappedBy = "post", cascade = CascadeType.PERSIST)`에서 CascadeType.PERSIST를 통해 JPA에게 자동으로 매핑된
       엔티티들을 한번에 save해주라고 설정할 수 있음을 몰랐다.
 - 꽤 많은 시간을 "연관관계", "파일첨부" 에 시간을 보냈는데 머리로는 간단한 작업들이 막상 개발할 때는 정확하게 모르고 있는 개념이 많다는걸 알게 됐고, 더 많은 문제를 만나고 해결하는 과정을 통해 겸손함과
   실력을 쌓고 싶다고 생각했다.
