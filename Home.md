@@ -33,7 +33,6 @@
     - [x] 비회원 댓글 작성 시 이름 비밀먼호
     - [ ] 비회원 댓글 삭제 - (같은 로직이므로 보류)
 - 회원 기능
-    - [ ] [스프링 시큐리티 학습](https://github.com/Chaedie/spring-security-in-action/commits/main)
     - [ ] [인증] 회원 가입, 로그인
         - [ ] 회원 가입 시 메일 인증 또는 문자 인증
         - [ ] OAuth2, 소셜 로그인 적용
