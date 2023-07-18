@@ -35,6 +35,7 @@
     - [ ] 비회원 댓글 삭제 - (같은 로직이므로 보류)
 - 회원 기능
     - [x] [[인증] 회원 가입, 로그인](https://github.com/Chaedie/spring-board/pull/23)
+        - @Transactional을 select에도 넣는 이유
         - [ ] 테스트 코드 작성
         - [ ] 밸리데이션 추가
         - [ ] 회원 가입 시 메일 인증 또는 문자 인증
