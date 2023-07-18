@@ -58,3 +58,4 @@
         - [ ] 통계 데이터 캐싱
     - [ ] 유량제어 학습
     - [ ] Data-JPA -> MyBatis 변경 (또는 Native Query 적용) SQL 실행 계획 확인 및 최적화
+    - [ ] Java에서의 비동기 학습
