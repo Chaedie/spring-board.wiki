@@ -41,17 +41,17 @@ findAll 보다 exists가 훨씬 빨리 실행될줄 알았는데 아니더라.
 > 검색하던 중 @Transactional으로 묶지 않은 경우 CP 누수가 발생하는 이슈가 있었다는 말에 @Transactional로 감싸보았다. 그리고 10만건 돌려보니 헐,, 순식간에 10만건이 바로 끝났다...
 
 ```java
- @GetMapping("/insertAuthMail")
-    @Transactional // 트랜잭셔널 하나로 해결이 되어 버린 이슈.. 
-    public String insert_100_000_AuthMail() {
+@GetMapping("/insertAuthMail")
+@Transactional // 트랜잭셔널 하나로 해결이 되어 버린 이슈.. 
+public String insert_100_000_AuthMail() {
 
-        for (int i = 0; i < 100_000; i++) {
-            emailAuthRepository.save(EmailAuth.builder()
-                    .userEmail(UUID.randomUUID().toString())
-                    .authCode(UUID.randomUUID().toString().substring(0, 8)).build());
-        }
-        return "done!";
+    for (int i = 0; i < 100_000; i++) {
+        emailAuthRepository.save(EmailAuth.builder()
+            .userEmail(UUID.randomUUID().toString())
+            .authCode(UUID.randomUUID().toString().substring(0, 8)).build());
     }
+    return "done!";
+}
 ```
 
 - 왜 그런지 이해가 안되는데 @Transactional과 Deadlock에 대해 찾아봐야겠다. 모르는게 많다. 아니 100중에 99가 새로 알아야할 내용들인 것 같다. ㅎㅎ
