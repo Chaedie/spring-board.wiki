@@ -57,6 +57,19 @@ public String insert_100_000_AuthMail() {
 - 왜 그런지 이해가 안되는데 @Transactional과 Deadlock에 대해 찾아봐야겠다. 모르는게 많다. 아니 100중에 99가 새로 알아야할 내용들인 것 같다. ㅎㅎ
 - 일단 주워들은 이야기들을 생각해봤을 때 의심가는 부분은 단건 Insert 문만 진행했기에 Row Lock이 걸려버린것 같은데 Row Lock이 걸려서 문제였다는 로그는 어떻게 남기는지? 어디서 확인하는지?, 그리고 Row Lock이 정확히 뭔지, 언제 발생하는지, 그리고 MySQL에서의 Row Lock 에 대해 알아봐야겠다.
 
+> 트랜잭셔널을 적어주면 속도가 개선 되는 이유를 찾았다.....
+
+- [[JPA] INSERT 속도 최적화 ](https://m.blog.naver.com/anstnsp/222078104956)
+- 위 글을 보면 save 자체에 @Tranasactional이 붙어 있고, 1만건을 수행하면 1만건의 트랜잭션이 시작-종료 된다는 뜻이다. 그런데 1만건을 한건의 트랜잭션으로 묶어주면 1건의 트랜잭션만 시작-종료 되므로 속도 개선이 일어난다.
+- 근데 위 글에선 list에 담아서 saveAll을 통해 1건으로 해라고 되어있다.
+- 내 코드에선 그런 작업을 한적이 없는데... 왜 속도가 개선되었을까? 그건 아마 JPA의 영속성 컨텍스트와 flush 때문인듯하다.
+    - flush는 영속성 컨텍스트의 변경 내용을 DB에 반영하는 작업이다.
+    - 10만건의 save를 통해 영속성 컨텍스트를 변경 시킨다.
+    - 그리고 단 한번의 트랜잭션만 커밋하기 때문에 Flush가 단 한 번만 동작한다. 
+    - 따라서 변경 감지, DB전송이 10만건 일어나는 경우 vs 쓰기 지연 으로 인해 1건만 변경감지, DB전송이 일어나는 경우를 비교하면 당연히 후자가 빠른것이다.... 찾았다.. ㅠㅠ 
+
+<img width="641" alt="Screenshot 2023-07-19 at 4 51 06 PM" src="https://github.com/Chaedie/spring-board/assets/88099590/e0154307-ff6f-4f0b-ba7e-7124899a127e">
+
 
 #### 해볼 내용들
 - [ ] findAll로 list.size() > 0이 빠를까? existsBy가 빠를까?
@@ -77,5 +90,5 @@ public String insert_100_000_AuthMail() {
 ](https://www.youtube.com/watch?v=zowzVqx3MQ4&t=612)
 - [
 메시지 큐에 대해 알아보자!](https://tecoble.techcourse.co.kr/post/2021-09-19-message-queue/)
+- [트랜잭션 간 Deadlock](https://redballs.tistory.com/entry/%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B0%84-Deadlock)
 - 
-
