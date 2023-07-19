@@ -48,7 +48,9 @@ findAll 보다 exists가 훨씬 빨리 실행될줄 알았는데 아니더라.
  
 #### 레퍼런스 
 - [[성능튜닝] 대규모 데이터 처리(메모리와 디스크, 웹 애플리케이션의 부하)](https://12bme.tistory.com/111)
-- [[DB 커넥션 풀(Connection pool)이란? HikariCP란?](https://code-lab1.tistory.com/209)](https://code-lab1.tistory.com/209)
+- [DB 커넥션 풀(Connection pool)이란? HikariCP란?](https://code-lab1.tistory.com/209)
+- [DBCP (DB connection pool)의 개념부터 설정 방법까지! hikariCP와 MySQL을 예제로 설명합니다! 이거 잘 모르면 힘들..
+](https://www.youtube.com/watch?v=zowzVqx3MQ4&t=612)
 - [
 메시지 큐에 대해 알아보자!](https://tecoble.techcourse.co.kr/post/2021-09-19-message-queue/)
 
