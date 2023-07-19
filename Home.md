@@ -41,7 +41,7 @@
         - [x] 회원 가입 시 메일 인증 또는 문자 인증
             - [ ] [쿼리 속도 비교, 대용량 배치 Insert](https://github.com/Chaedie/spring-board/wiki/%EC%9D%B8%EC%A6%9D%EB%A9%94%EC%9D%BC-%EC%BF%BC%EB%A6%AC-%EC%86%8D%EB%8F%84-%EB%B9%84%EA%B5%90,-%EB%B0%B0%EC%B9%98-%EB%8C%80%EC%9A%A9%EB%9F%89-Insert-(%EA%B0%91%EC%9E%90%EA%B8%B0-%EA%B6%81%EA%B8%88%ED%95%B4%EC%84%9C-%ED%95%B4%EB%B3%B8))
             - [ ] 이메일 인증, 코드 테이블 Redis로 이동
-            - [ ] 이메일 인증 버튼 여러번 누를 경우 어떻게 처리 할건지??
+            - [ ] [이메일 인증 버튼 여러번 누를 경우 어떻게 처리 할건지??](https://github.com/Chaedie/spring-board/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85-%EC%8B%9C-%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EB%98%90%EB%8A%94-%EB%AC%B8%EC%9E%90-%EC%9D%B8%EC%A6%9D)
         - [ ] OAuth2, 소셜 로그인 적용
     - [ ] [인가] 로그인 된 팀에 따라 게시판 입장 가능 여부
     - [ ]  마이페이지 (프로필 사진, 로그인 수, 글 리스트, 댓글 리스트)
