@@ -7,6 +7,20 @@ findAll 보다 exists가 훨씬 빨리 실행될줄 알았는데 아니더라.
 - findAll 25ms 가량
 - existBy 40ms 가량
 
+아래에 있을 많은 과정을 겪고 다시 돌아와 20만건 정도의 데이터를 가진 상태에서 확인을 해보니 예상했던 결과가 나왔다.
+
+1. 데이터가 많아지니 예상대로 findAll이 100ms이상, existsBy가 50ms로 limit으로 찾고 끝내는 것이 빠르게나왔다.
+2. 아래 Explain과 초는 MySQLWorkBench에서 생쿼리 날렸을 경우의 속도이다.
+
+<img width="1336" alt="Screenshot 2023-07-19 at 5 10 46 PM" src="https://github.com/Chaedie/spring-board/assets/88099590/103c6ad3-6e8b-46ba-8e5f-7bbc27b785b3">
+
+<img width="1340" alt="Screenshot 2023-07-19 at 5 07 09 PM" src="https://github.com/Chaedie/spring-board/assets/88099590/01523359-5afc-445c-9f4e-042466cfc48b">
+
+
+<img width="442" alt="Screenshot 2023-07-19 at 5 08 20 PM" src="https://github.com/Chaedie/spring-board/assets/88099590/8b628feb-db0a-44c5-9edb-3ea3e4ed8946">
+
+<img width="370" alt="Screenshot 2023-07-19 at 5 08 43 PM" src="https://github.com/Chaedie/spring-board/assets/88099590/70a4e947-bade-4fbc-93b7-2f311b9ad5fc">
+
 ---
 
 ### 대용량 배치 INSERT
