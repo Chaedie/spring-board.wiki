@@ -9,7 +9,7 @@ findAll 보다 exists가 훨씬 빨리 실행될줄 알았는데 아니더라.
 
 아래에 있을 많은 과정을 겪고 다시 돌아와 20만건 정도의 데이터를 가진 상태에서 확인을 해보니 예상했던 결과가 나왔다.
 
-1. 데이터가 많아지니 예상대로 findAll이 100ms이상, existsBy가 50ms로 limit으로 찾고 끝내는 것이 빠르게나왔다.
+1. 데이터가 많아지니 예상대로 findAll이 100ms이상, existsBy가 50ms로 limit으로 1건만 찾고 끝내는 것이 빠르게나왔다. 이는 count와 exists로 비교해도 1건만 찾아도 true로 return되는 exists가 빠른것과 같은 원리다.
 2. 아래 Explain과 초는 MySQLWorkBench에서 생쿼리 날렸을 경우의 속도이다.
 
 <img width="1336" alt="Screenshot 2023-07-19 at 5 10 46 PM" src="https://github.com/Chaedie/spring-board/assets/88099590/103c6ad3-6e8b-46ba-8e5f-7bbc27b785b3">
@@ -83,6 +83,8 @@ public String insert_100_000_AuthMail() {
     - 따라서 변경 감지, DB전송이 10만건 일어나는 경우 vs 쓰기 지연 으로 인해 1건만 변경감지, DB전송이 일어나는 경우를 비교하면 당연히 후자가 빠른것이다.... 찾았다.. ㅠㅠ 
 
 <img width="641" alt="Screenshot 2023-07-19 at 4 51 06 PM" src="https://github.com/Chaedie/spring-board/assets/88099590/e0154307-ff6f-4f0b-ba7e-7124899a127e">
+
+출처: 자바 ORM 표준 JPA 프로그래밍 - 김영한 저
 
 ---
 
