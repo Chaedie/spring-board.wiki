@@ -55,6 +55,7 @@ public String insert_100_000_AuthMail() {
 ```
 
 - 왜 그런지 이해가 안되는데 @Transactional과 Deadlock에 대해 찾아봐야겠다. 모르는게 많다. 아니 100중에 99가 새로 알아야할 내용들인 것 같다. ㅎㅎ
+- 일단 주워들은 이야기들을 생각해봤을 때 의심가는 부분은 단건 Insert 문만 진행했기에 Row Lock이 걸려버린것 같은데 Row Lock이 걸려서 문제였다는 로그는 어떻게 남기는지? 어디서 확인하는지?, 그리고 Row Lock이 정확히 뭔지, 언제 발생하는지, 그리고 MySQL에서의 Row Lock 에 대해 알아봐야겠다.
 
 
 #### 해볼 내용들
@@ -62,6 +63,9 @@ public String insert_100_000_AuthMail() {
     - [ ] 데이터가 많아지면 어떨까? 
     - [ ] (인덱스) byUserEmailAndAuthCode 이니까 (userEmail, authCode)로 인덱스를 걸면 훨씬 빨라지나?
     - [ ] (인덱스) 인덱스 걸 경우 인서트 속도는 많이 달라지나? 
+- [ ] @Transactional과 Dead Lock의 관계
+    - [ ] Row Lock이 뭔지? 왜 언제 발생? 예방하는 방법?
+    - [ ] Row Lock 등 발생 시 로깅하는 법, 또는 확인하는 법
 - [ ] Spring Batch 또는 DB 한방 쿼리로 Insert 하는 방법 알아보기
 - [ ] 메시지 큐를 활용하여 비동기적으로 DB Call을 날리면 어떻게 되나?
     - [ ] 도대체 메시지 큐는 어떻게 쓰는건가? (Redis || Kafka) - 이건 궁금해도 시간관계상 후순위로 미루는게 낫지않나? 
