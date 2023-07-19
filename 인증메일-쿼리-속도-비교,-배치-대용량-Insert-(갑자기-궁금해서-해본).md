@@ -36,6 +36,26 @@ findAll 보다 exists가 훨씬 빨리 실행될줄 알았는데 아니더라.
     - 궁금한 점이 for문으로 인서트 쿼리를 쭉쭉 날리는데 이걸 동기적으로 처리하고 있다. 근데 이걸 DBMS에서 자동으로 큐잉시키고 여러 프로세스나 스레드로 나눠서 작업을 진행하는 것인지??? 만약 이 가설이 맞다면 느려지는데 조금 이해는 된다. 최초 API 콜들은 메시지 큐가 비어있는 상태였고, 가면 갈수록 유휴 자원이 없어지고 큐에 차있던 작업들을 완성하는데 까지 시간이 걸리니까. 
     - 그렇다면 for문을 통해 동기적으로 DB 콜을 날리는걸 비동기로 날리고 메시지 큐를 중간에 둬서 속도 느려지는걸 방지하겠다는 생각은 이미 DB가 알아서 해주고있는건가? 확인해봐야겠다.
 
+---
+
+> 검색하던 중 @Transactional으로 묶지 않은 경우 CP 누수가 발생하는 이슈가 있었다는 말에 @Transactional로 감싸보았다. 그리고 10만건 돌려보니 헐,, 순식간에 10만건이 바로 끝났다...
+
+```java
+ @GetMapping("/insertAuthMail")
+    @Transactional // 트랜잭셔널 하나로 해결이 되어 버린 이슈.. 
+    public String insert_100_000_AuthMail() {
+
+        for (int i = 0; i < 100_000; i++) {
+            emailAuthRepository.save(EmailAuth.builder()
+                    .userEmail(UUID.randomUUID().toString())
+                    .authCode(UUID.randomUUID().toString().substring(0, 8)).build());
+        }
+        return "done!";
+    }
+```
+
+- 왜 그런지 이해가 안되는데 @Transactional과 Deadlock에 대해 찾아봐야겠다. 모르는게 많다. 아니 100중에 99가 새로 알아야할 내용들인 것 같다. ㅎㅎ
+
 
 #### 해볼 내용들
 - [ ] findAll로 list.size() > 0이 빠를까? existsBy가 빠를까?
@@ -53,4 +73,5 @@ findAll 보다 exists가 훨씬 빨리 실행될줄 알았는데 아니더라.
 ](https://www.youtube.com/watch?v=zowzVqx3MQ4&t=612)
 - [
 메시지 큐에 대해 알아보자!](https://tecoble.techcourse.co.kr/post/2021-09-19-message-queue/)
+- 
 
