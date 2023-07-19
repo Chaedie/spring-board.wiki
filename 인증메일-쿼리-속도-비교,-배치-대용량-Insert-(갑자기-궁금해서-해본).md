@@ -93,10 +93,10 @@ public String insert_100_000_AuthMail() {
 - 
 
 #### 해볼 내용들
-- [ ] findAll로 list.size() > 0이 빠를까? existsBy가 빠를까?
-    - [ ] 데이터가 많아지면 어떨까? 
-    - [ ] (인덱스) byUserEmailAndAuthCode 이니까 (userEmail, authCode)로 인덱스를 걸면 훨씬 빨라지나?
-    - [ ] (인덱스) 인덱스 걸 경우 인서트 속도는 많이 달라지나? 
+- [x] findAll로 list.size() > 0이 빠를까? existsBy가 빠를까? 
+    - [x] 데이터가 많아지면 어떨까? -> 데이터 적을땐 이상하게 existsBy가 느렸지만 **데이터가 많아지니 예상대로 existsBy가 빠르다**
+    - [x] (인덱스) byUserEmailAndAuthCode 이니까 (userEmail, authCode)로 인덱스를 걸면 훨씬 빨라지나?
+-> **인덱스로 인한 select 성능은 크게 차이 없었다. 그것도 신기하네**
 - [ ] @Transactional과 Dead Lock의 관계
     - [ ] Row Lock이 뭔지? 왜 언제 발생? 예방하는 방법?
     - [ ] Row Lock 등 발생 시 로깅하는 법, 또는 확인하는 법
