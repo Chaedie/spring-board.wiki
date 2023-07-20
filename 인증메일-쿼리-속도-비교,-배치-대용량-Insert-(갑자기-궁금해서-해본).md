@@ -94,6 +94,13 @@ public String insert_100_000_AuthMail() {
 
 <img width="852" alt="Screenshot 2023-07-20 at 11 51 08 AM" src="https://github.com/Chaedie/spring-board/assets/88099590/dff942f0-afe1-4d7b-a913-532c16ac3df5">
 
+- 모니터에는 힙이 어떻게 되는지 볼 수 없지만, `Heap Dump` 버튼을 눌러서 힙덤프를 뜨고, 해당 시점에서의 영속성컨텍스트의 사이즈를 확인할 수 있었다..!! 1분만에 PersistenceContext의 사이즈가 늘어나는걸 볼수 있다. ㅋㅋㅋ 
+- 이 사이즈가 늘어남에 따라 dirty check에 소요되는 시간이 비례하게 늘어나야하는게 가설인데....!!! 상관관계가 있을 것으로 에상된다.
+
+<img width="726" alt="Screenshot 2023-07-20 at 11 58 40 AM" src="https://github.com/Chaedie/spring-board/assets/88099590/1f474790-815d-4aa7-8df3-0cfda5c088d0">
+
+<img width="722" alt="Screenshot 2023-07-20 at 11 59 46 AM" src="https://github.com/Chaedie/spring-board/assets/88099590/0ef9471a-fa2e-4ef2-977b-9c97f881d8d1">
+
 
 ---
 
