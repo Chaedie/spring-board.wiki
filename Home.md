@@ -47,7 +47,7 @@
     - [ ]  마이페이지 (프로필 사진, 로그인 수, 글 리스트, 댓글 리스트)
 - 통계 기능
     - [x] [팀 게시판 추가](https://github.com/Chaedie/spring-board/wiki/%ED%8C%80-%EA%B2%8C%EC%8B%9C%ED%8C%90-%EC%B6%94%EA%B0%80)
-    - [x] 게시글 조회수
+    - [x] [게시글 조회수](https://github.com/Chaedie/spring-board/wiki/%5BRedis%5D-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C%EC%88%98)
     - [ ] 게시판 별 조회수
     - [ ] 사이트 Today, Total
     - [ ] 회원 수, 게시글 수, 댓글 수
