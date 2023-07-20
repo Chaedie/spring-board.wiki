@@ -103,7 +103,8 @@ public String insert_100_000_AuthMail() {
 
 <img width="847" alt="Screenshot 2023-07-20 at 12 02 49 PM" src="https://github.com/Chaedie/spring-board/assets/88099590/9bd0e873-1200-4c94-bdcb-285bcd000f2d">
 
-<img width="847" alt="Screenshot 2023-07-20 at 12 04 38 PM" src="https://github.com/Chaedie/spring-board/assets/88099590/ff952017-d318-4d0e-84e2-fe4f30329004">
+<img width="847" alt="Screenshot 2023-07-20 at 12 06 11 PM" src="https://github.com/Chaedie/spring-board/assets/88099590/8b30b764-2fd9-4df4-8f5e-9602653264d2">
+
 
 ---
 
