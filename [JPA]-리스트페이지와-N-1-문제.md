@@ -21,8 +21,11 @@ JPA의 N+1 문제에 대한 아티클을 3번 정도 읽은 것 같다.
 - `default_batch_fetch_size=2`로 늘려주면 5번 + 5번의 쿼리를 실행
 - `default_batch_fetch_size=5`의 경우 2번 + 2번의 쿼리 실행
 
+<img width="760" alt="Screenshot 2023-07-20 at 9 08 24 PM" src="https://github.com/Chaedie/spring-board/assets/88099590/69cbab96-2bb1-4bce-96be-7b1a6f46de90">
+
 #### 생각
 
 - N+1 문제의 경우 워낙 유명하고, JPA를 시작하자마자 들었던 말이라 금방 원인을 찾을 수 있었다. 
 - 평소에 다양한 문제 케이스에 대한 아티클을 읽어 두면 문제 발생 시 그냥 넘기지 않고 조기에 발견할 수 있다.
 - 다만 직접 겪어 보지 않으면 와닿지 않을 수 있다는 점도 염두에 둬야한다. ㅎㅎ 
+- Nit: 스크린샷을 찍고 보니 teamList 처럼 조회는 잦지만 변경은 잘 되지 않는 쿼리는 캐싱을 적용해야겠다...
