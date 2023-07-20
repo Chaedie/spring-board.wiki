@@ -86,6 +86,15 @@ public String insert_100_000_AuthMail() {
 
 출처: 자바 ORM 표준 JPA 프로그래밍 - 김영한 저
 
+#### Heap Dump
+
+- 매번 Flush를 하면서 dirty check(변경 감지)와 DB에 반영하는 작업 때문에 느려지는건 이해했다. 그런데 dirty check를 해야하는 영속성 컨텍스트의 사이즈가 계속적으로 커지기 때문에 점점 느려지는것 이라고 생각하면 될것같은데 그럼 영속성 컨텍스트의 사이즈는 어떻게 보는건가? 
+- 서버 장애관련 글을 보다보니 VisualVM이라는 툴로 Heap Dump 를 볼 수 있다고 해서 단건 flush가 동작하도록 하고 heap size를 확인했다. 
+- heap size와 느려지는 속도의 상관관계는 명확하진 않아보인다. 조금 아쉬운 결과.
+
+<img width="852" alt="Screenshot 2023-07-20 at 11 51 08 AM" src="https://github.com/Chaedie/spring-board/assets/88099590/dff942f0-afe1-4d7b-a913-532c16ac3df5">
+
+
 ---
 
 #### Row Lock에 대해 알아보자
