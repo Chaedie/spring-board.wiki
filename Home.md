@@ -58,8 +58,8 @@
     - [ ] 부하 데이터 뽑기
     - [ ] [스케쥴] 지속적으로 게시글 작성 되도록
     - [ ] 게시글 많은 경우 최적화
-        - [ ] Redis 세팅
-        - [ ] navBar 팀 정보 캐싱
+        - [x] Redis 세팅
+        - [x] [navBar 팀 정보 캐싱](https://github.com/Chaedie/spring-board/wiki/%5BRedis%5D--%EC%84%B1%EB%8A%A5-%EB%B9%84%EA%B5%90-%E2%80%90-@Cacheable-vs-List%EB%B0%A9%EC%8B%9D-%EC%A7%81%EC%A0%91-%EA%B5%AC%ED%98%84)
         - [ ] 리스트 페이지 캐싱
         - [ ] 통계 데이터 캐싱
     - [ ] 유량제어 학습
