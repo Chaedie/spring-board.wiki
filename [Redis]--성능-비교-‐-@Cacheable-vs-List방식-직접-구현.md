@@ -14,6 +14,7 @@ select (cache hit)
 
 ##### @Cacheable
 
+```
 Hibernate: select team0_.team_id as team_id1_3_, team0_.team_korean_name as team_kor2_3_, team0_.team_name as team_nam3_3_ from team team0_
 StopWatch '': running time = 34615291 ns
 ---------------------------------------------
@@ -101,3 +102,5 @@ StopWatch '': running time = 13001125 ns
 ns         %     Task name
 ---------------------------------------------
 013001125  100%  
+
+```
